@@ -1,0 +1,31 @@
+[project]
+name = "fastapi-app"
+version = "0.1.0"
+description = "FastAPI application"
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    "fastapi==0.109.0",
+    "uvicorn==0.27.0",
+    "httpx==0.26.0",
+    "pydantic==2.5.3",
+    "sqlalchemy==2.0.25",
+    "python-multipart==0.0.6",
+    "jinja2==3.1.3",
+    "cryptography==41.0.7"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "black",
+    "ruff"
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["main", "models", "adapters", "database"]
